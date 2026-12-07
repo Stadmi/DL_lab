@@ -1,0 +1,17 @@
+{
+  "seed": 42,
+  "batch_size": 32,
+  "epochs": 12,
+  "rate_weights": [
+    0.02,
+    0.1,
+    0.5
+  ],
+  "image_size": 128,
+  "latent_channels": 16,
+  "learning_rate": 0.0005,
+  "clip_norm": 1.0,
+  "train_count": 162770,
+  "val_count": 19867,
+  "version": 1
+}
